@@ -35,9 +35,7 @@ I used the fork to build a work tally. Its only job was to track what needed to 
 
 ![Claude Code builders and Pi reviewers, all in one view](/img/omnigent-4-hours/3_agents_panel.png)
 
-**A separate session for the deck.** Finally I opened a third session just for the presentation. By then I wasn't writing slides, I was editing them. One line from me, "really reduce the text on slide 3", and this happened:
-
-![Slide 3, before and after one prompt](/img/omnigent-4-hours/3_slide_before_after.png)
+**A separate session for the deck.** Finally I opened a third session just for the presentation. By then I wasn't writing slides, I was editing them, mostly with one-line asks like "really reduce the text on slide 3".
 
 The presentation itself went fine. What stuck with me:
 

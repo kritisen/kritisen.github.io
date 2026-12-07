@@ -13,7 +13,7 @@ Last week I had an important presentation and about 4 hours to prep. Because the
 
 The other important point: I relied fully on Omnigent for those 4 hours, and this post should show how powerful Omnigent is. *Omnigent is an open-source (Apache 2.0) framework for running AI coding agents. It lets you run agents like Claude Code, Codex and Pi side by side, fork sessions, and watch all of them from one UI.* You can find it at [omnigent.ai](https://omnigent.ai/).
 
-For this post I've swapped the real subject for a simulated pharma case. "Meridian Biopharma" is a fictional company, and the names and data in the screenshots are made up. Its drug safety team had two problems. Adverse-event reports were piling up faster than reviewers could triage them, and duplicate reports of the same case were inflating the counts, so nobody trusted the weekly safety numbers. I needed a diagnosis, a few working prototypes and a plan they could act on.
+For this post I've swapped the real subject for a simulated pharma case. "Meridian Biopharma" is a fictional company, and the names and data in the screenshots are made up.
 
 Here's how the 4 hours looked:
 

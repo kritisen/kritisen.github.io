@@ -7,21 +7,19 @@ meta-description: "How I prepped for a big presentation in 4 hours with Omnigent
 tags: [ai, agents, omnigent]
 ---
 
-*The scenario in this post is simulated. "Meridian Biopharma" is a fictional pharma company, and the names and data in the screenshots are made up.*
-
 When I use AI in my day-to-day work, I'm usually working on several things at once. I kick off multiple AI runs, then keep jumping between them. The AI is fast. The context switching is what slows me down.
 
-Last week I had an important presentation and about 4 hours to prep. For this post I've swapped the real subject for a simulated pharma case: a supply chain team with two problems. Their cloud data spend kept going up, and their late-shipment alerts fired on almost everything, so planners had stopped looking at them. I needed a diagnosis, a few working prototypes and a plan they could act on.
+Last week I had an important presentation and about 4 hours to prep. Because the meeting was high priority, I tried a different approach. Instead of juggling multiple tasks like I usually do, I turned off every other AI run and worked only on this one. Turns out the time crunch, and sticking to just one task, taught me a lot of tricks for using AI efficiently.
 
-So I turned off every other AI run and worked only on this, all inside Omnigent.
+The other important point: I relied fully on Omnigent for those 4 hours, and this post should show how powerful Omnigent is. *Omnigent is an open-source (Apache 2.0) framework for running AI coding agents. It lets you run agents like Claude Code, Codex and Pi side by side, fork sessions, and watch all of them from one UI.* You can find it at [github.com/omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent).
 
-*Omnigent is an open-source (Apache 2.0) framework for running AI coding agents. It lets you run agents like Claude Code, Codex and Pi side by side, fork sessions, and watch all of them from one UI.*
+For this post I've swapped the real subject for a simulated pharma case. "Meridian Biopharma" is a fictional company, and the names and data in the screenshots are made up. Its supply chain team had two problems. Their cloud data spend kept going up, and their late-shipment alerts fired on almost everything, so planners had stopped looking at them. I needed a diagnosis, a few working prototypes and a plan they could act on.
 
 Here's how the 4 hours looked:
 
 ![One goal, three sessions, agents doing the building](/img/omnigent-4-hours/1_process_diagram.png)
 
-**One session to read everything.** I started with a single session and gave it the emails and logs. No building yet, just understanding the problem.
+**One session to read everything.** I started with a single session and gave it the context (emails, Slack messages and so on) and the logs. No building yet, just understanding the problem.
 
 **Fork once it knows enough.** Once that session had a good grasp of the problem, I forked it. The fork keeps the full conversation, so I didn't have to explain anything again.
 
@@ -29,7 +27,7 @@ Here's how the 4 hours looked:
 
 ![The fork shows up as its own session](/img/omnigent-4-hours/2_forked_work_tally.png)
 
-The fork became my "work tally" session. Its only job was to track what needed to be built and what was done. I also had it write me a technical study guide so I could handle the hard questions in the room.
+I used the fork to build a work tally. Its only job was to track what needed to be built and what was done. I also had it write me a technical study guide so I could handle the hard questions in the room.
 
 ![The work tally (a few of the 26 items shown): what's done, what's partial, what's left](/img/omnigent-4-hours/2_work_tally.png)
 
@@ -41,10 +39,8 @@ The fork became my "work tally" session. Its only job was to track what needed t
 
 ![Slide 3, before and after one prompt](/img/omnigent-4-hours/3_slide_before_after.png)
 
-The presentation itself went fine. What stuck with me was the 4 hours before it.
+The presentation itself went fine. What stuck with me:
 
-I usually treat AI as a way to do more things at once. That morning I did one thing, and the agents did the many things. My job came down to three questions: what are we building, is it done, and is it right. The work tally answered the first two. A second model answered the third.
+- The 4 hours spent building the presentation, and what they taught me about using time and resources well with a powerful AI meta-harness like Omnigent.
 
-Next time I'm short on time, I won't open more agents. I'll close the other ones.
-
-If you work with AI agents every day, give Omnigent a try. It's open source: [github.com/omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent). Start with one goal and fork a session when it gets crowded. I'd like to hear how you set up yours.
+If you work with AI agents every day, give Omnigent a try. It's open source: [github.com/omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent). Start with one goal and fork a session when it gets crowded. Happy to answer any questions if you're trying out Omnigent.

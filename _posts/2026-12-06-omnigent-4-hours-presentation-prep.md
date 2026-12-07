@@ -11,9 +11,9 @@ When I use AI in my day-to-day work, I'm usually working on several things at on
 
 Last week I had an important presentation and about 4 hours to prep. Because the meeting was high priority, I tried a different approach. Instead of juggling multiple tasks like I usually do, I turned off every other AI run and worked only on this one. Turns out the time crunch, and sticking to just one task, taught me a lot of tricks for using AI efficiently.
 
-The other important point: I relied fully on Omnigent for those 4 hours, and this post should show how powerful Omnigent is. *Omnigent is an open-source (Apache 2.0) framework for running AI coding agents. It lets you run agents like Claude Code, Codex and Pi side by side, fork sessions, and watch all of them from one UI.* You can find it at [github.com/omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent).
+The other important point: I relied fully on Omnigent for those 4 hours, and this post should show how powerful Omnigent is. *Omnigent is an open-source (Apache 2.0) framework for running AI coding agents. It lets you run agents like Claude Code, Codex and Pi side by side, fork sessions, and watch all of them from one UI.* You can find it at [omnigent.ai](https://omnigent.ai/).
 
-For this post I've swapped the real subject for a simulated pharma case. "Meridian Biopharma" is a fictional company, and the names and data in the screenshots are made up. Its drug safety team had two problems. Adverse-event reports were piling up faster than reviewers could triage them, and duplicate reports of the same case were inflating the counts, so nobody trusted the weekly safety numbers. I needed a diagnosis, a few working prototypes and a plan they could act on.
+For this post I've swapped the real subject for a simulated pharma case. "Meridian Biopharma" is a fictional company, and the names and data in the screenshots are made up.
 
 Here's how the 4 hours looked:
 
@@ -35,10 +35,14 @@ I used the fork to build a work tally. Its only job was to track what needed to 
 
 ![Claude Code builders and Pi reviewers, all in one view](/img/omnigent-4-hours/3_agents_panel.png)
 
+**GitHub as the source of truth.** Every build task ended in a pull request on a private GitHub repo, and that list of PRs became the system of record for all three sessions. The work tally session checked the PRs to decide what was actually done, and the deck session read them to know what had been built before anything went on a slide. If it wasn't in a closed PR, it didn't count.
+
+![The build session's closed PRs: one record every session could check](/img/omnigent-4-hours/4_closed_prs.png)
+
 **A separate session for the deck.** Finally I opened a third session just for the presentation. By then I wasn't writing slides, I was editing them, mostly with one-line asks like "really reduce the text on slide 3".
 
 The presentation itself went fine. What stuck with me:
 
 - The 4 hours spent building the presentation, and what they taught me about using time and resources well with a powerful AI meta-harness like Omnigent.
 
-If you work with AI agents every day, give Omnigent a try. It's open source: [github.com/omnigent-ai/omnigent](https://github.com/omnigent-ai/omnigent). Start with one goal and fork a session when it gets crowded. Happy to answer any questions if you're trying out Omnigent.
+If you work with AI agents every day, give Omnigent a try. It's open source: [omnigent.ai](https://omnigent.ai/). Start with one goal and fork a session when it gets crowded. Happy to answer any questions if you're trying out Omnigent.
